@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedra Papel e Tesoura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Pedra, Papel e Tesoura</h1>
+
+    <div class="arena">
+        <div>
+            <h2>Você</h2>
+            <div id="emoji-jogador" class="emoji">❔</div>
+        </div>
+
+        <div>
+            <h2>Computador</h2>
+            <div id="emoji-computador" class="emoji">❔</div>
+        </div>
+    </div>
+
+    <div class="botoes">
+        <button data-escolha="pedra">🪨 Pedra</button>
+        <button data-escolha="papel">📄 Papel</button>
+        <button data-escolha="tesoura">✂️ Tesoura</button>
+    </div>
+
+    <h2 id="resultado"></h2>
+<button id="reiniciar" hidden>
+    Jogar Novamente
+</button>
+    <audio id="som-vitoria" src="vitoria.mp3"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
